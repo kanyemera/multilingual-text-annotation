@@ -108,6 +108,25 @@ It is not intended to represent a production-scale dataset or claim professional
 - Data quality awareness
 - Analytical reasoning and attention to detail
 
+
+## Dataset Validation
+
+The sample dataset was validated using a Python script (`scripts/validate_dataset.py`).
+
+Validation checks include:
+- Required columns are present.
+- No missing values in required fields.
+- No duplicate record IDs.
+- Language labels belong to the supported languages.
+- Intent and sentiment labels follow the defined categories.
+
+**Validation result:** Passed
+
+- Total records: 24
+- Missing required values: 0
+- Duplicate IDs: 0
+- Invalid labels: 0
+
 ---
 
 **Purpose:** Demonstrate practical readiness for multilingual AI data annotation, text classification and data quality tasks.
