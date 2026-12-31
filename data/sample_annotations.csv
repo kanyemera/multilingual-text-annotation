@@ -1,0 +1,25 @@
+id,text,language,intent,sentiment,rationale
+1,"Muraho, mwamfasha kumenya amasaha ibiro bifunguriraho?",Kinyarwanda,Information Request,Neutral,Asks for information about office opening hours.
+2,"Nkeneye ubufasha bwo kwiyandikisha kuri serivisi.",Kinyarwanda,Service Request,Neutral,Requests assistance with service registration.
+3,"Maze iminsi ntegereje igisubizo ariko nta cyo ndabona.",Kinyarwanda,Complaint,Negative,Expresses dissatisfaction about not receiving a response.
+4,"Murakoze cyane ku bufasha mwampaye.",Kinyarwanda,Positive Feedback,Positive,Expresses appreciation for the assistance received.
+5,"Ni ibihe byangombwa bisabwa kugira ngo nsabe iyi serivisi?",Kinyarwanda,Information Request,Neutral,Asks which documents are required for a service.
+6,"Mwambwira uko nakemura ikibazo cyo kwinjira muri konti yanjye?",Kinyarwanda,Service Request,Neutral,Requests help resolving an account access problem.
+7,"Serivisi mwampaye yaratinze cyane kandi sinamenyeshejwe impamvu.",Kinyarwanda,Complaint,Negative,Complains about a delayed service and lack of communication.
+8,"Nishimiye uburyo mwakiriye ubusabe bwanjye. Murakoze.",Kinyarwanda,Positive Feedback,Positive,Expresses satisfaction with how the request was handled.
+9,"Bonjour, quels sont les documents nécessaires pour cette demande ?",French,Information Request,Neutral,Asks for information about required documents.
+10,"Je voudrais de l'aide pour créer mon compte.",French,Service Request,Neutral,Requests assistance with account creation.
+11,"Cela fait deux semaines que j'attends sans aucune réponse.",French,Complaint,Negative,Expresses dissatisfaction about a lack of response.
+12,"Merci pour votre accueil et votre excellent service.",French,Positive Feedback,Positive,Expresses appreciation for good service.
+13,"À quelle heure le bureau ferme-t-il aujourd'hui ?",French,Information Request,Neutral,Asks about the office closing time.
+14,"Pouvez-vous m'aider à réinitialiser mon mot de passe ?",French,Service Request,Neutral,Requests assistance with a password reset.
+15,"Le système ne fonctionne toujours pas malgré mes signalements.",French,Complaint,Negative,Reports an unresolved technical problem.
+16,"Je suis très satisfait de la rapidité de votre intervention.",French,Positive Feedback,Positive,Expresses satisfaction with the speed of assistance.
+17,"Could you tell me how to apply for this service?",English,Information Request,Neutral,Asks for information about a service application process.
+18,"I need help updating my personal information.",English,Service Request,Neutral,Requests assistance with updating personal information.
+19,"I have contacted support several times but nobody has responded.",English,Complaint,Negative,Expresses dissatisfaction about unanswered support requests.
+20,"Thank you for resolving my issue so quickly.",English,Positive Feedback,Positive,Expresses appreciation for a quickly resolved issue.
+21,"What are the requirements for opening an account?",English,Information Request,Neutral,Asks for information about account requirements.
+22,"Please help me recover access to my account.",English,Service Request,Neutral,Requests assistance with account recovery.
+23,"The service has been unavailable for three days.",English,Complaint,Negative,Reports dissatisfaction with an unavailable service.
+24,"Your staff were very helpful and professional.",English,Positive Feedback,Positive,Expresses positive appreciation for staff assistance.
